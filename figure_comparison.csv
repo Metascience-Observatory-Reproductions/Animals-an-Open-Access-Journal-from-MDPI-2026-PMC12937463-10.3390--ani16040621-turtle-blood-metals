@@ -1,0 +1,25 @@
+figure,panel,metal,matrix,species,sheet,n,reproduced_cells,file_mean,file_se,file_mean_plus_se,published_bar_top,published_cap,one_pixel,bar_diff_px,cap_diff_px
+3a,Magnesium,Mg (μg/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,0,270.2,6.48,276.7,267.4,279.3,2.65,+1.1,-1.0
+3a,Magnesium,Mg (μg/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,0,257.9,4.645,262.5,256.8,263.4,2.65,+0.4,-0.3
+3a,Magnesium,Mg (μg/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,39,743.8,10.2,754,738.5,753.1,2.65,+2.0,+0.3
+3a,Magnesium,Mg (μg/g),plasma,C. mydas,PLASMA C.MYDAS,55,39,728.6,20.54,749.2,727.9,747.8,2.65,+0.3,+0.5
+3a,Iron,Fe (μg/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,0,2118,38.68,2156,2124,2165,7.36,-0.9,-1.2
+3a,Iron,Fe (μg/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,0,2024,32.35,2057,2029,2062,7.36,-0.6,-0.7
+3a,Iron,Fe (μg/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,23,17.07,0.8449,17.92,18.41,22.09,7.36,-0.2,-0.6
+3a,Iron,Fe (μg/g),plasma,C. mydas,PLASMA C.MYDAS,55,43,40.42,1.842,42.26,40.5,44.18,7.36,-0.0,-0.3
+3a,Zinc,Zn (μg/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,0,41.18,0.8417,42.02,41.34,42.03,0.171,-0.9,-0.0
+3a,Zinc,Zn (μg/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,0,37.23,1.045,38.28,37.23,38.43,0.171,+0.0,-0.9
+3a,Zinc,Zn (μg/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,0,18.88,1.459,20.34,18.92,20.29,0.171,-0.2,+0.3
+3a,Zinc,Zn (μg/g),plasma,C. mydas,PLASMA C.MYDAS,55,0,33.77,2.577,36.34,33.98,36.55,0.171,-1.3,-1.2
+3b,Copper,Cu (μg/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,0,1.882,0.05828,1.941,1.883,1.949,0.022,-0.0,-0.4
+3b,Copper,Cu (μg/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,0,2.426,0.0693,2.495,2.434,2.5,0.022,-0.4,-0.2
+3b,Copper,Cu (μg/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,0,4.887,0.1314,5.019,4.879,5.011,0.022,+0.4,+0.3
+3b,Copper,Cu (μg/g),plasma,C. mydas,PLASMA C.MYDAS,55,0,6.563,0.3198,6.883,6.575,6.905,0.022,-0.5,-1.0
+3b,Cadmium,Cd (ng/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,8,2956,106.8,3063,2957,3064,12,-0.1,-0.1
+3b,Cadmium,Cd (ng/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,12,248.5,15.97,264.5,257.9,269.9,12,-0.8,-0.4
+3b,Cadmium,Cd (ng/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,38,746.7,31.69,778.4,749.6,773.6,12,-0.2,+0.4
+3b,Cadmium,Cd (ng/g),plasma,C. mydas,PLASMA C.MYDAS,55,45,92.33,3.455,95.79,101.9,101.9,12,-0.8,-0.5
+3b,Lead,Pb (ng/g),cell concentrates,L. olivacea,ERITHROCYTES L.OLIVACEA,65,16,40.71,2.189,42.9,40.75,43.21,0.448,-0.1,-0.7
+3b,Lead,Pb (ng/g),cell concentrates,C. mydas,ERITHROCYTES C.MYDAS,71,23,47.51,3.272,50.79,47.46,50.82,0.448,+0.1,-0.1
+3b,Lead,Pb (ng/g),plasma,L. olivacea,PLASMA L.OLIVACEA,101,45,129.5,5.128,134.6,129.4,135,0.448,+0.2,-0.8
+3b,Lead,Pb (ng/g),plasma,C. mydas,PLASMA C.MYDAS,55,45,90.22,3.491,93.71,90.45,93.81,0.448,-0.5,-0.2
